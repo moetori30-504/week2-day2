@@ -4,9 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Contact</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <!-- header section -->
     <header>
       <h1>Day 2 DEMO Contact Us</h1>
       <nav>
@@ -16,8 +17,44 @@
         </ul>
       </nav>
     </header>
+    <!-- main secton-->
+    <main>
+      <h2>contact us</h2>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste ullam
+        reiciendis porro similique nemo quod explicabo iusto et at eligendi
+        ipsam harum exercitationem ratione eveniet, itaque debitis suscipit,
+        totam eaque!
+      </p>
+    </main>
 
-    <main></main>
-    <footer></footer>
+    <footer>
+      <!-- created forms for inputs -->
+      <form action="">
+        <label>
+          Email
+          <input aria-required="true" type="text" id="email" name="email" />
+        </label>
+        <!-- created a label for each input -->
+        <label for="subject">subject</label>
+        <input type="text" id="subject" name="subject" />
+
+        <label for="content">Message</label>
+        <input type="text" name="content" id="content" />
+        <button> submit the form </button>
+      </form>
+      <!-- google search form with label and input  -->
+      <form class="mt-5" action="https://www.google.com/search">
+        <label for="q">search google</label>
+        <input type="text" name="q" id="q" />
+      </form>
+
+      <section class="mt-5">
+        <p>Test</p>
+        <label for="box">Check this box</label>
+        <input type="checkbox" name="box" id="box" />
+      </section>
+      <div class="mt-5"></div>
+    </footer>
   </body>
 </html>
